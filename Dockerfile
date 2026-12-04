@@ -1,5 +1,5 @@
 # Debian slim variant; digest updates are configured in renovate.json.
-FROM ghcr.io/astral-sh/uv@sha256:1c5124a3f7e5ed7726c64bf64e498ce8ae070d73e8c26f4867eed4449882739b
+FROM ghcr.io/astral-sh/uv@sha256:30ec12669a921f9bc865bac187cd8fe402d9ef79f88a9d1c2caec8ab41af1705
 
 ENV UV_PYTHON_INSTALL_DIR=/opt/python \
     UV_LINK_MODE=copy \
